@@ -1,0 +1,18 @@
+{
+  "name": "1.4-create-typescript-class-hierarchy-for-vehicles",
+  "version": "1.0.0",
+  "description": "Create a TypeScript class hierarchy representing different vehicles (e.g., Car, Bicycle, Truck) with properties and methods specific to each type.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@autocode.git.epam.com:madhumiga_vijayakumar/1.4-create-typescript-class-hierarchy-for-vehicles.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

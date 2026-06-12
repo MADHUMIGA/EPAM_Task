@@ -1,0 +1,28 @@
+/* Counter Component Styles */
+.counter-container {
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.counter-button {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: 1px solid #646cff;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  transition: border-color 0.25s;
+}
+
+.counter-button:hover {
+  border-color: #535bf2;
+}

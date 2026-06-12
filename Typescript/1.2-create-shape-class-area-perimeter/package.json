@@ -1,0 +1,18 @@
+{
+  "name": "1.2-create-shape-class-area-perimeter",
+  "version": "1.0.0",
+  "description": "Create a TypeScript class representing a basic shape (e.g., rectangle, circle) with methods to calculate area and perimeter.",
+  "main": "dist/shapes.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@autocode.git.epam.com:madhumiga_vijayakumar/1.2-create-shape-class-area-perimeter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
